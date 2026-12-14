@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://yornmeun-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2f81f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website" /></a>
   <a href="https://github.com/yornmeun"><img src="https://img.shields.io/badge/GitHub-yornmeun-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
   <a href="https://github.com/yornmeun?tab=repositories"><img src="https://img.shields.io/badge/Code%20Portfolio-Repositories-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Code portfolio" /></a>
 </p>
