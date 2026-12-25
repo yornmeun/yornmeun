@@ -102,7 +102,7 @@
 ## Contact
 
 <p align="center">
-  <a href="https://yornmeun-portfolio.vercel.app"><img src="https://img.shields.io/badge/Website-yornmeun--portfolio.vercel.app-2f81f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Personal portfolio" /></a>
+  <a href="https://yornmeun.vercel.app"><img src="https://img.shields.io/badge/Website-yornmeun--portfolio.vercel.app-2f81f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Personal portfolio" /></a>
   <a href="https://github.com/yornmeun"><img src="https://img.shields.io/badge/GitHub-@yornmeun-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </p>
 
